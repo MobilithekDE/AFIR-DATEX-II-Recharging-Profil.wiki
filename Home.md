@@ -1,1 +1,1 @@
-Welcome to the AFIR-DATEX-II-Recharging-Profil wiki!
+Wird es ein Konzept zum Fehlerhandling geben? Z.B. wie gehe ich mit Downtimes um? Was passiert, wenn ich fehlerhafte Daten sende? Muss ich Retry Mechnismen einbauen? Gibt es einen Tech-Support?
