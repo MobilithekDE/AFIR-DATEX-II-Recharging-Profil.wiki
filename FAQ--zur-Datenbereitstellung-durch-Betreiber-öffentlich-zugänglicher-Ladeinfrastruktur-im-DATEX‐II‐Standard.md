@@ -160,7 +160,11 @@ A: Für jede Ladestation kann (und muss) im DATEX II Modell ein "Operator" angeg
 
 A: Im OCPI v2.2.1/v2.3.0 fehlen noch Datenfelder, die nach AFIR verpflichtend sind. An einer neuen Version wird daher gearbeitet. Ob es dann dafür Konverter geben wird, muss abgewartet werden. 
 Im Folgenden nennen wir Beispiele für Konverter der derzeitigen Versionen von OCPI und DATEX II. Diese wurden nicht von der Mobilithek geprüft und stellen daher keine Empfehlungen dar: 
+
 CONDAX - OICP to DATEX II: https://github.com/hubject/oicp-datex-II-converter/blob/main/Documentation_CONDAX_v1.0
+
 OCHP-DATEX2-Converter: https://github.com/e-clearing-net/OCHP-DATEX2-Converter
+
 NDW OCPI-Receiver: https://github.com/NDW-Realtime/ndw-ocpi-receiver/tree/main/ncis-ci-o-cecs
+
 WWCP DATEX II: https://github.com/OpenChargingCloud/WWCP_DatexII
