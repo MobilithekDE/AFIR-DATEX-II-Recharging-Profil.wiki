@@ -1,60 +1,72 @@
-Fragen zu Regulierung und Rahmenbedingungen
+# Fragen zu Regulierung und Rahmenbedingungen
 
-# 1. F: Wird DATEX II künftig überall zum Standard?
+## 1. F: Wird DATEX II künftig überall zum Standard?
 
 A: Der delegierte Rechtsakt der Europäischen Kommission betreffend die Spezifikationen und Abläufe zur Verfügbarkeit und Zugänglichkeit von Daten zu Infrastrukturen für alternative Kraftstoffe (AFIR) sieht die Bereitstellung der Daten im DATEX II-Format durch die Verpflichteten ab 14.04.2026 in allen Mitgliedstaaten vor. Die derzeit veröffentlichte Standard-Version von DATEX II (CEN/TS 16157-10:2022-05) deckt die von der AFIR-Verordnung geforderten Datenelemente bislang nicht vollständig ab. Deutschland hat daher das Datenmodell aktualisiert und um die fehlenden Elemente erweitert und stellt diese neue Version auch allen europäischen Partnern zur Verfügung. Die Kennzeichnung für nationale IDs sind in Form eines Erweiterungsmechanismus integriert, den jedes Land nach seinen Bedarfen individuell anpassen kann. 
 Weiterhin wird diese Version derzeit bereits über das Projekt NAPCORE in die europäische Standardisierung eingebracht, so dass auch formal die anstehende Überarbeitung von CEN/TS 16157-10 dieses Modell zukünftig abbilden wird. 
 Die technischen Elemente des deutschen Profils werden über ein Git-Repository bereitgestellt. Allerdings wird der DATEX II Standard im Rahmen des NAPCORE-Projekts (SWG 4.1) auf europäischer Ebene entwickelt und gepflegt, eine davon abweichende Entwicklung ist nicht vorgesehen.
  
-# 2. F: Warum werden nicht marktübliche Standards wie OICP oder OCPI für die Datenlieferung verwendet?
+## 2. F: Warum werden nicht marktübliche Standards wie OICP oder OCPI für die Datenlieferung verwendet?
 
 A: An marktüblichen Standards gibt es nichts auszusetzen. Die EU-Regulierung fordert jedoch in ihrem Wunsch nach europaweit harmonisierter Datenbereitstellung die Bereitstellung in DATEX II. 
 
-# 3. F: In der AFIR-Verordnung wird auf delegierte Rechtsakte verwiesen, die gemeinsame technische Anforderungen für die API regeln sollen (Art. 20(3) und 20(6)): Gibt es bereits konkrete Spezifikationen für die API (nicht DATEX II), insbesondere zu Datenformat, Frequenz und Qualität?
+## 3. F: In der AFIR-Verordnung wird auf delegierte Rechtsakte verwiesen, die gemeinsame technische Anforderungen für die API regeln sollen (Art. 20(3) und 20(6)): Gibt es bereits konkrete Spezifikationen für die API (nicht DATEX II), insbesondere zu Datenformat, Frequenz und Qualität?
 A: In Deutschland ist die benannte API genau die Schnittstelle zur Mobilithek und das Datenformat ist DATEX II, speziell das für Deutschland entwickelte DATEX II Profil. 
 Die zu nutzende API ist entsprechend die generische Schnittstelle der Mobilithek, die nicht speziell für DATEX II ausgelegt ist. Allerdings ist nur mit DATEX II die Anwendung des sog. “Delta-Mechanismus” der Mobilithek nutzbar. Dieser ermöglicht, dass nur Änderungen zu vorangegangenen Datenlieferung gesendet bzw. empfangen werden können und nicht jedes Mal vollständige Datenpakete übermittelt werden müssen.
 Die EU Kommission wird noch eine delegierte Verordnung zu den technischen Anforderungen an eine API vorlegen. Die bisherigen Entwürfe lassen erkennen, dass die API der Mobilithek diese Anforderungen erfüllt.
  
-# 4. F: Warum ist die Datenbereitstellung in Form des DATEX II Profils erforderlich und eine Zulieferung über OCPI nicht ausreichend?
+## 4. F: Warum ist die Datenbereitstellung in Form des DATEX II Profils erforderlich und eine Zulieferung über OCPI nicht ausreichend?
+
 A: Es spricht nichts dagegen, OCPI-Daten anzubinden. Die Mobilithek verfügt über eine generische Schnittstelle, über die auch OCPI oder andere Formate bereitgestellt werden können. Allerdings verlangt der europäische Gesetzgeber ab April 2026 eine Bereitstellung im DATEX II Standard. Dahinter steckt der Wunsch nach einer europaweiten Harmonisierung der Daten. Wer die Datenanbindung aus Ressourcengründen nicht zweimal innerhalb eines Jahres vornehmen kann, sollte daher so bald wie möglich direkt in DATEX II bereitstellen.
  
-5.	F: Die AFIR-VO schreibt vor, dass Daten frei und kostenlos verfügbar sein müssen. Folgt daraus, dass alle Daten ausschließlich unter der CC0-Lizenz veröffentlicht werden müssen? 
+## 5. F: Die AFIR-VO schreibt vor, dass Daten frei und kostenlos verfügbar sein müssen. Folgt daraus, dass alle Daten ausschließlich unter der CC0-Lizenz veröffentlicht werden müssen? 
+
 A: Die AFIR-Verordnung sieht vor, dass die Mitgliedstaaten bestimmte Daten über die Infrastruktur für alternative Kraftstoffe in offener und nichtdiskriminierender Weise über den nationalen Zugangspunkt zugänglich machen (Artikel 20 Absatz 4 AFIR). Die Daten müssen kostenfrei verfügbar sein und die Anwendungsprogrammierschnittstelle (API) muss freien und uneingeschränkten Zugang zu den Daten bieten. Vor diesem Hintergrund empfiehlt sich die Verwendung der CC0-Lizenz.
 Die Verpflichtung der Mitgliedstaaten aus Artikel 20 Absatz 4 AFIR macht keine Vorgaben zu konkreten Lizenzen, unter der die Daten zu veröffentlichen sind. Damit können grundsätzlich alle Open-Data-Lizenzen verwendet werden. Da Datennutzer vermutlich nicht nur an den Daten einzelner Betreiber interessiert sind, sollten jedoch die Nutzungsbedingungen für die Daten möglichst einheitlich gestaltet werden. In der Praxis führt die Kombination unterschiedlicher Open Data Lizenzen bezüglich der Einheitlichkeit der Nutzungsbedingungen zu Schwierigkeiten. 
 Wir empfehlen ganz klar die CC0, da diese den größten Spielraum für Nachnutzer der Daten bietet. Allein, wenn seitens des Nationalen Zugangspunktes ein deutschlandweiter Datensatz aus den Einzellieferungen erstellt werden soll, wird das nur unter Berücksichtigung einer einheitlichen Lizenz gelingen. Dieser Datensatz muss auch wieder unter einer bestimmten Lizenz veröffentlicht werden und dies wird nicht gelingen, wenn darin eine unbekannte Anzahl unterschiedlicher Nutzungsbedingungen vereint werden muss.
 
-6.	F: Welche Nachteile hat die Nutzung von CC-BY oder ähnlichen Lizenzen im Vergleich zu CC0?
+## 6. F: Welche Nachteile hat die Nutzung von CC-BY oder ähnlichen Lizenzen im Vergleich zu CC0?
+
 A: Die Möglichkeiten der Nachnutzbarkeit sind bei der CC0 deutlich höher, als bei der CC-BY. Allein die erforderliche Namensnennung führt bei jeglichen Anwendungen, die die Daten vieler Betreiber vereinen wollen zu praktischen Schwierigkeiten.
 
-7.	F: Was genau versteht die AFIR-Verordnung unter dynamischen Daten? Welche dynamischen Daten müssen in welcher Aktualität bereitgestellt werden?
-A:	Bestimmte dynamische Daten (vgl. Artikel 20 Absatz 3 lit. c AFIR) sind nach dem Entwurf des delegierten Rechtsakts der Europäischen Kommission in Echtzeit zu aktualisieren, jedenfalls nicht später als eine Minute nach dem das Aktualisierungserfordernis verursachenden Ereignisses. Dies betrifft z. B. die Ad-hoc Preise für die Auflade- bzw. Betankungsdienstleistung sowie den Betriebs- und Verfügbarkeitszustand.
+## 7. F: Was genau versteht die AFIR-Verordnung unter dynamischen Daten? Welche dynamischen Daten müssen in welcher Aktualität bereitgestellt werden?
 
-8.	F: Ist für den Ausweis einer vollständigen Stromlieferung aus erneuerbaren Energien eine „Nachvergrünung“ mit europäischen Herkunftsnachweisen (GOs) zulässig?
+A: Bestimmte dynamische Daten (vgl. Artikel 20 Absatz 3 lit. c AFIR) sind nach dem Entwurf des delegierten Rechtsakts der Europäischen Kommission in Echtzeit zu aktualisieren, jedenfalls nicht später als eine Minute nach dem das Aktualisierungserfordernis verursachenden Ereignisses. Dies betrifft z. B. die Ad-hoc Preise für die Auflade- bzw. Betankungsdienstleistung sowie den Betriebs- und Verfügbarkeitszustand.
+
+## 8. F: Ist für den Ausweis einer vollständigen Stromlieferung aus erneuerbaren Energien eine „Nachvergrünung“ mit europäischen Herkunftsnachweisen (GOs) zulässig?
+
 A: Ja, der Entwurf des delegierten Rechtsaktes verweist im Annex zur Konkretisierung auf die Herkunftsnachweise „(EU Guarantee of Origin (GO) scheme)“. Es dürfte daher für die Angabe „Ja, Strom zu 100 % geliefert aus erneuerbaren Quellen“ genügen, einen Stromtarif zu wählen, in dem der Strom gem. § 42 EnWG i.V.b. § 79 EEG2023 als erneuerbar gekennzeichnet werden darf. 
  
-9.	F: Welche Betreiber sind entsprechend der AFIR-Verordnung von der Datenbereitstellungspflicht befreit? Sind beispielsweise Betreiber öffentlicher Ladepunkte mit <50 kW (AC) Kapazität befreit? 
+## 9. F: Welche Betreiber sind entsprechend der AFIR-Verordnung von der Datenbereitstellungspflicht befreit? Sind beispielsweise Betreiber öffentlicher Ladepunkte mit <50 kW (AC) Kapazität befreit? 
+
 A: Es sind nur Ladepunkte ausgenommen, an denen keine Zahlung für den Aufladedienst verlangt wird.
  
-10.	F: Hat ein CPO seine Pflicht zur Datenbereitstellung erfüllt, wenn er die Daten im DATEX II Format in der Mobilithek bereitstellt? Oder muss er selbst auch noch eine offene API zur Verfügung stellen?
+## 10. F: Hat ein CPO seine Pflicht zur Datenbereitstellung erfüllt, wenn er die Daten im DATEX II Format in der Mobilithek bereitstellt? Oder muss er selbst auch noch eine offene API zur Verfügung stellen?
+
 A: Die Bereitstellung über die Mobilithek ist ausreichend.
  
-11.	F: Welcher Zeitrahmen gilt für die Verpflichtung zur Datenlieferung entsprechend der in der AFIR-Verordnung gemachten Vorgaben?
-A:	Wir legen den verpflichteten CPOs dringend nahe, ihre Daten so bald wie möglich im DATEX II-Datenmodell auf der Mobilithek zur Verfügung zu stellen. Vorteilhaft daran ist für die CPO, dass ein Mehraufwand durch die letztlich erforderliche Umstellung auf DATEX II vermieden wird. Außerdem sind einheitliche Daten am besten nutzbar. Uns ist bewusst, dass es für die CPOs praktisch herausfordernd wird, ihre Daten vollständig und fristgerecht bis Mitte April dieses Jahres auf der Mobilithek zur Verfügung zu stellen, da das Inkrafttreten der Rechtsakte zu Daten quasi zeitlich mit dem Ablauf der darin vorgesehenen Umsetzungsfrist zusammenfallen dürfte. Die hiesige Erwartung an die CPOs ist daher, dass sie die Ladeinfrastrukturdaten so früh wie möglich, vollständig und im DATEX II-Format auf der Mobilithek zur Verfügung stellen.
+## 11. F: Welcher Zeitrahmen gilt für die Verpflichtung zur Datenlieferung entsprechend der in der AFIR-Verordnung gemachten Vorgaben?
+
+A: Wir legen den verpflichteten CPOs dringend nahe, ihre Daten so bald wie möglich im DATEX II-Datenmodell auf der Mobilithek zur Verfügung zu stellen. Vorteilhaft daran ist für die CPO, dass ein Mehraufwand durch die letztlich erforderliche Umstellung auf DATEX II vermieden wird. Außerdem sind einheitliche Daten am besten nutzbar. Uns ist bewusst, dass es für die CPOs praktisch herausfordernd wird, ihre Daten vollständig und fristgerecht bis Mitte April dieses Jahres auf der Mobilithek zur Verfügung zu stellen, da das Inkrafttreten der Rechtsakte zu Daten quasi zeitlich mit dem Ablauf der darin vorgesehenen Umsetzungsfrist zusammenfallen dürfte. Die hiesige Erwartung an die CPOs ist daher, dass sie die Ladeinfrastrukturdaten so früh wie möglich, vollständig und im DATEX II-Format auf der Mobilithek zur Verfügung stellen.
 Spätestens ab dem 14.04.2026 müssen alle diese Kriterien erfüllt sein.
  
-12.	F: Wird „Plug&Charge“ im Bereich der verpflichtenden Angaben für Ladepunkte / Stecker entsprechend der in ISO 15118 vorgenommenen Definition verstanden?
+## 12 F: Wird „Plug&Charge“ im Bereich der verpflichtenden Angaben für Ladepunkte / Stecker entsprechend der in ISO 15118 vorgenommenen Definition verstanden?
+
 A: Ja, Plug&Charge ist definiert wie in der ISO 15118.
 Die entsprechende Definition in der EU-Regulierung lautet:
 “Possibility of conducting automatic authentication and authorisation of the recharging session on the basis of a contract-based payment concluded between the end user and the mobility service provider (yes/no) in a recharging point."
 Die DATEX II Definition wird dem entsprechend auch einen Hinweis auf die ISO 15118 erhalten.
  
-13.	F: Wer profitiert von den bereitgestellten, einheitlichen Daten zur Ladeinfrastruktur profitieren?
+## 13. F: Wer profitiert von den bereitgestellten, einheitlichen Daten zur Ladeinfrastruktur profitieren?
+
 A: Mit offenen und in einem einheitlichen Format bereitgestellten Daten soll es Verbraucherinformationsdiensten einfach ermöglicht werden, die notwendigen Informationen über alle verfügbaren Ladestationen und deren Parameter zu erhalten, um diese Informationen in Dienste für Endkunden zu integrieren.
  
-14.	F: Verletzt die öffentliche Bereitstellung der Daten durch eine staatliche Institution das Wettbewerbsrecht?
+## 14. F: Verletzt die öffentliche Bereitstellung der Daten durch eine staatliche Institution das Wettbewerbsrecht?
+
 A: Die Mobilithek als staatlich betriebene technische Infrastruktur tritt nicht als Datenbereitsteller auf, sondern als Vermittler der Daten. Die Idee bei der Nutzung des Datenbrokers ist es, bei den durch EU-Regulierung betroffenen Unternehmen den Erfüllungsaufwand zu reduzieren. So müssen die betroffenen Unternehmen nicht die geforderte nach außen offene API implementieren und mit allem, was dazu gehört, betreiben. Sie brauchen sich nur mit dem Datenbroker der Mobilithek verbinden, der dann seinerseits die Schnittstelle zu allen anfragenden Systemen stellt.
 
-15.	F: Wie knüpft die Datenbereitstellung im Sinne der AFIR Verordnung an bestehende privatwirtschaftliche Praktiken des Datenaustauschs an? 
+## 15. F: Wie knüpft die Datenbereitstellung im Sinne der AFIR Verordnung an bestehende privatwirtschaftliche Praktiken des Datenaustauschs an? 
+
 A: Die Vorgabe der EU besagt, dass die Daten über die NAPs verfügbar gemacht werden sollen. Es gilt, europaweit harmonisiert einen offenen, diskriminierungsfreien Zugang zu Daten sicherzustellen. Die technische Machbarkeit des NAP-Konzeptes ist seit 2013 durch die Verwendung des NAPs für die Markttransparenzstelle für Kraftstoffe des BKartA sowie andere dynamische Daten des Straßenverkehrs nachgewiesen. Die technischen und Latenz-Anforderungen sind dort vergleichbar.
  
 16.	F: Ist die Einbindung des Ladesäulenregisters der BNetzA in die Mobilithek geplant? Ist derzeit eine Anbindung sowohl an das Ladesäulenregister der BNetzA als auch an die Mobilithek erforderlich? 
