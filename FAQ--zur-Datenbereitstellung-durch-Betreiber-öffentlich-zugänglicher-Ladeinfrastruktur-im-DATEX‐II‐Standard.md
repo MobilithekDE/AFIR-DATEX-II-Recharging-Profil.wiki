@@ -82,7 +82,7 @@ A: Sie können sich bereits jetzt registrieren und sich mit der Plattform vertra
 
 ## 18. F: Gibt es eine Anleitung für Anlegen und Verwalten von Ladeinfrastruktur-bezogenen Datenangeboten auf der Mobilithek?
 
-A: Ja, für das Anlegen und Verwalten von Datenangeboten liegt eine gesonderte Anleitung vor. Diese beschreibt u.a. wie Sie die sog. Metadaten, also Beschreibungstexte, für Ihre Datenangebote befüllen sollen.
+A: Ja, für das Anlegen und Verwalten von Datenangeboten liegt ein gesonderter [Leitfaden](https://github.com/MobilithekDE/AFIR-DATEX-II-Recharging-Profil/blob/main/Mobilithek-Leitfaden_fuer_AFIR-Recharging-Datenangebote_250414.pdf) vor. Dieser beschreibt u.a. wie Sie die sog. Metadaten, also Beschreibungstexte, für Ihre Datenangebote befüllen sollen.
 
 ## 19. F: Welche Support Optionen stehen bei Fragen zur Implementierung, Einrichtung und dem Testen der Datenbereitstellung zur Verfügung?
 
