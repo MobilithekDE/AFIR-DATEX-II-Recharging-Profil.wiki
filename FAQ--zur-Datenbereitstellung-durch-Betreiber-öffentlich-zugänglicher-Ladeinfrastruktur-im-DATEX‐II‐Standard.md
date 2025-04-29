@@ -79,84 +79,88 @@ A: Die Informationen, die die Bundesnetzagentur (BNetzA) für das Ladesäulenreg
 ## 17. F: Müssen Verpflichtete mit der Registrierung für die Mobilithek warten, bis die weiterführenden Informationen zum Datenprofil und zur Nutzung veröffentlicht wurden?
 
 A: Sie können sich bereits jetzt registrieren und sich mit der Plattform vertraut machen. Es sollten aber noch keine Datenangebote für DATEX II-Datenlieferungen angelegt werden. Bitte warten Sie hiermit, bis die finale Version des Datenprofils vorliegt. Wir werden hierüber rechtzeitig informieren. 
- 
-## 18. F: Welche Support Optionen stehen bei Fragen zur Implementierung, Einrichtung und dem Testen der Datenbereitstellung zur Verfügung?
+
+## 18. F: Gibt es eine Anleitung für Anlegen und Verwalten von Ladeinfrastruktur-bezogenen Datenangeboten auf der Mobilithek?
+
+A: Ja, für das Anlegen und Verwalten von Datenangeboten liegt eine gesonderte Anleitung vor. Diese beschreibt u.a. wie Sie die sog. Metadaten, also Beschreibungstexte, für Ihre Datenangebote befüllen sollen.
+
+## 19. F: Welche Support Optionen stehen bei Fragen zur Implementierung, Einrichtung und dem Testen der Datenbereitstellung zur Verfügung?
 
 A: Wenn Sie Fragen bei der Anbindung an die Mobilithek oder der Implementierung der technischen Schnittstelle haben, können Sie den [Service Desk der Mobilithek](https://mobilithek.info/contact) kontaktieren. 
  
-## 19. F: Wird die Anleitung zur Nutzung der Mobilithek für die nach AFIR Datenlieferpflichtigen in einer englischsprachigen Version zur Verfügung gestellt?
+## 20. F: Wird die Anleitung zur Nutzung der Mobilithek für die nach AFIR Datenlieferpflichtigen in einer englischsprachigen Version zur Verfügung gestellt?
 
 A: Ja, wir werden die Anleitung auch in englischer Sprache veröffentlichen.
  
-## 20.	F: Existiert eine API für die Bereitstellung der – statischen und dynamischen - Daten über die Mobilithek? Liegt eine Dokumentation der Nutzung dieser API vor? Sind Dokumentationen und technische Informationen zur Datenbereitstellung entsprechend der AFIR Verordnung verfügbar?
+## 21.	F: Existiert eine API für die Bereitstellung der – statischen und dynamischen - Daten über die Mobilithek? Liegt eine Dokumentation der Nutzung dieser API vor? Sind Dokumentationen und technische Informationen zur Datenbereitstellung entsprechend der AFIR Verordnung verfügbar?
 
 A: Die Lieferung der Daten erfolgt über die angebotene Schnittstelle der Mobilithek. Diese ist in der [Technischen Schnittstellenbeschreibung](https://mobilithek.info/cms/downloads/tssb-de) im Hilfe-Bereich der Mobilithek dokumentiert. Für die AFIR-Daten spezifische Informationen werden in gesonderten Dokumenten zur Verfügung gestellt. Informationen hierzu werden hier veröffentlicht: https://nationale-leitstelle.de/ladeinfrastruktur-im-eu-kontext/ unter "Downloads".
  
-## 21. F: Gibt es ein Konzept für die Fehlerbehandlung, das den Umgang mit Ausfallzeiten, fehlerhaften Datenübertragungen und Wiederholungsmechanismen regelt? Steht zudem ein technischer Support zur Verfügung?
+## 22. F: Gibt es ein Konzept für die Fehlerbehandlung, das den Umgang mit Ausfallzeiten, fehlerhaften Datenübertragungen und Wiederholungsmechanismen regelt? Steht zudem ein technischer Support zur Verfügung?
 
 A: Geplante Ausfallzeiten können über eine Kontaktfunktion der Mobilithek an die Abonnenten Ihrer Datenangebote kommuniziert werden. Fehlerhafte Daten werden durch das Senden von korrekten Daten überschrieben. Die Mobilithek bietet ein Service Desk zur Nutzerunterstützung an. 
  
-## 22. F: Kann die Mobilithek prüfen, ob gelieferten Daten die Anforderungen der AFIR-VO erfüllen?
+## 23. F: Kann die Mobilithek prüfen, ob gelieferten Daten die Anforderungen der AFIR-VO erfüllen?
 
 A: Nein, die Mobilithek führt keine Prüfung über die AFIR-Konformität aus. 
 
-## 23. F: Werden die dynamischen Daten in der Mobilithek archiviert oder historisiert?
+## 24. F: Werden die dynamischen Daten in der Mobilithek archiviert oder historisiert?
 
 A: Nein, es stehen immer nur die aktuell gültigen Daten zum Abruf bzw. zur Auslieferung zur Verfügung. 
  
-## 24. F: Ist eine Bereitstellung historischer Informationen über die Mobilithek geplant? 
+## 25. F: Ist eine Bereitstellung historischer Informationen über die Mobilithek geplant? 
 
 A: Es ist jedem freigestellt, aus abonnierten Daten eigene Historien abzuleiten und daraus für Endverbraucher relevante Informationen am Markt anzubieten.
  
-## 25. F: Wird künftig das eigenständige Hochladen des Datenformats erforderlich sein? 
+## 26. F: Wird künftig das eigenständige Hochladen des Datenformats erforderlich sein? 
 
 A: Sobald das Datenprofil und die JSON-Schemas finalisiert sind, werden diese in der Mobilithek hinterlegt. Ein Hochladen durch die Nutzenden beim Anlegen von Datenangeboten ist dann nicht mehr erforderlich. 
  
-## 26. F: Stellt die Mobilithek Testmöglichkeiten für die Bereitstellung der Daten zur Verfügung, die eine Prüfung vor der Veröffentlichung ermöglicht? 
+## 27. F: Stellt die Mobilithek Testmöglichkeiten für die Bereitstellung der Daten zur Verfügung, die eine Prüfung vor der Veröffentlichung ermöglicht? 
 A: Es gibt verschiedene "Sichtbarkeitsstufen" in der Mobilithek: offen, intern und limitiert. Sie können das Angebot zunächst mit "limitierter" Sichtbarkeit veröffentlichen, dann sehen nur Sie es und niemand sonst. Wenn dann alles funktioniert, können Sie die Sichtbarkeit auf "offen" setzen.
 
-## 27. F: Ist das Erstellen von Datenangeboten über die API möglich? Ist dabei je CPO das Erstellen eines Angebots oder mehrerer Angebote erforderlich? 
+## 28. F: Ist das Erstellen von Datenangeboten über die API möglich? Ist dabei je CPO das Erstellen eines Angebots oder mehrerer Angebote erforderlich? 
 
 A: Es müssen ein statisches und ein dynamisches Datenangebot angelegt werden. Darin können die Informationen für alle Ladestationen, die Sie betreiben, enthalten sein. Es ist somit nicht erforderlich (aber möglich), pro CPO Datenangebote anzulegen. Es können alle Stationen verschiedener Betreiber in einem Datenangebot-Paar veröffentlicht werden. In den Metadaten sollte aber angeben sein, für welche Betreiber das Angebot gilt. 
 Darüber hinaus gibt es die Möglichkeit, Datenangebote zu kopieren und dann nur die Angaben zu ändern, die die Angebote unterscheidet.
 
-## 28. F: ist die Übermittlung der Daten auch über einen Datenaggregator möglich oder ist eine direkte Verbindung erforderlich? Können die Angebote mehrerer Betreiber durch „Erfüllungsgehilfen“ in einem Angebot zusammengefasst werden? 
+## 29. F: ist die Übermittlung der Daten auch über einen Datenaggregator möglich oder ist eine direkte Verbindung erforderlich? Können die Angebote mehrerer Betreiber durch „Erfüllungsgehilfen“ in einem Angebot zusammengefasst werden? 
 
 A: Es existieren zwei Möglichkeiten – das Anlegen eines Datenangebots je Betreiber oder das Zusammenfassen der Daten mehrerer Betreiber in einem Datenangebot. Bei einem zusammengefassten Angebot muss angegeben werden, für welche Betreiber der Erfüllungsgehilfe die Datenübermittlung übernimmt. 
 Wird ein Formular je Betreiber ausgefüllt, bietet es sich an, ein für einen Betreiber bereits erstelltes Formular zu kopieren und nur die betreiberspezifischen Angaben zu ändern. Das spart Zeit beim Ausfüllen.
 
-## 29. F: Ist eine Aggregation der dynamischen Daten bei Deltas vollständig aufseiten der Mobilithek abbildbar?
+## 30. F: Ist eine Aggregation der dynamischen Daten bei Deltas vollständig aufseiten der Mobilithek abbildbar?
 
 A: Die Delta-Übertragung stellt eine Vereinfachung bzgl. der Datenübertragung dar - und zwar auf beiden Seiten, Datengeber und Datennehmer. Auch ein Datennehmer möchte nicht minütlich die Belegung einer Vielzahl von Ladepunkten erhalten, wenn sich nur eine davon ändert. Darüber hinaus ist es ein Prinzip der Mobilithek, die gebrokerten Daten nicht eigenmächtig zu verändern.
 
-## 30. F: Ist für die API der Mobilithek eine OpenApi Definition verfügbar?
+## 31. F: Ist für die API der Mobilithek eine OpenApi Definition verfügbar?
 
 A: Für Datennehmer wird dies angeboten, für Datengeber ist dies nicht vorgesehen.
 
-## 31. F: Wie können Daten aus der Mobilithek per API bezogen werden?
+## 32. F: Wie können Daten aus der Mobilithek per API bezogen werden?
 
 A: Dateninteressente können Datenangebote der einzelnen Datenbereitsteller über sogenannte Abonnements von der Mobilithek beziehen. Die Bezugsmechanismen sind in den [FAQ](https://mobilithek.info/help/faq) erläutert, siehe dort unter “Daten beziehen und Abonnements”. Ein Datenangebot, das die gesamte Ladeinfrastruktur in Deutschland abdeckt, existiert jedoch derzeit nicht. 
 
 # Fragen zu DATEX II:
  
-## 32. F: Is there any English documentation available on DATEX II and the implementation of AFIR in Germany?
+## 33. F: Is there any English documentation available on DATEX II and the implementation of AFIR in Germany?
 
 A: DATEX II is international. For this reason, the model itself is in English, and there is an Englisch Data Dictionary available with English definitions. It contains all elements used in the profile, but does not describe the profile itself. Specific usage is described in the German documentation.
 
-## 33. F: Ist der Preis des Ad-hoc-Ladens Teil des definierten DATEX II Formats? 
+## 34. F: Ist der Preis des Ad-hoc-Ladens Teil des definierten DATEX II Formats? 
 
 A: Ja, der Ad-Hoc Preis ist im DATEX II Modell enthalten und muss im dynamischen Teil übermittelt werden. Weitere Strompreisangaben (z. B. vertragsbasierte Tarife) sind möglich. 
 
-## 34. F: Wie berücksichtigt das Datenmodell unterschiedliche Preismodelle neben dem „Ad-hoc“ Preis wie bspw. das „vertragsbasierte Laden“ oder das Durchleitungsmodell („bring your own contract“)?
+## 35. F: Wie berücksichtigt das Datenmodell unterschiedliche Preismodelle neben dem „Ad-hoc“ Preis wie bspw. das „vertragsbasierte Laden“ oder das Durchleitungsmodell („bring your own contract“)?
 
 A: Das hier vorgeschlagene Datenmodell erfüllt die Verpflichtung der Mitgliedstaaten, die bereitzustellenden Daten der Infrastrukturbetreiber zugänglich zu machen, vgl. Artikel 20 Absätze 2 und 4 AFIR. In der AFIR werden die Infrastrukturbetreiber im Regelungsbereich des punktuellen Aufladens bzw. punktuellen Betankens (vgl. Artikel 2 Nummern 47 bzw. 55 AFIR) bzgl. der Preisbildung und -transparenz (vgl. Artikel 5 bzw. 7) im Vergleich zum vertragsbasierten Laden (z. B. Durchleitungsmodell) umfassenden Anforderungen unterworfen. Im Dienst des Verbraucherschutzes sind ausschließlich die Infrastrukturbetreiber dazu verpflichtet, u. a. den ad-hoc Preis zwecks Vergleichbarkeit zur Verfügung zu stellen. Die Verpflichtung der Mobilitätsdienstleister, die Preise für vertragsbasierte Dienstleistungen zur Verfügung zu stellen, müsste national geregelt werden. Neben den rechtlichen und technischen Herausforderungen ist die Umsetzung zur leichten Preisvergleichbarkeit kompliziert.
 In anderen Mitgliedsstaaten haben die vertragsbasierten Modelle auch einen geringeren Stellenwert, als in Deutschland. Mit der AFIR soll dafür gesorgt werden, dass die Informationsversorgung für Kunden insgesamt besser wird (z. B. Standortinformationen, Belegungsstatus), und das europaweit einheitlich. Der Fokus der EU-Kommission lag hierbei nicht primär auf der Preisinformation. Insofern wird im hier vorgeschlagenen Datenmodell, das sich an den AFIR-Vorgaben orientiert, auch nur der Ad-hoc Preis angezeigt. 
 
-## 35. F: Im Falle der Datenbereitstellung durch Backendbetreiber stimmen Betreiber und Datenbereitsteller nicht überein. An welcher Stelle ist daher im DATEX II Profil der Betreiber der Ladestation zu dokumentieren? 
+## 36. F: Im Falle der Datenbereitstellung durch Backendbetreiber stimmen Betreiber und Datenbereitsteller nicht überein. An welcher Stelle ist daher im DATEX II Profil der Betreiber der Ladestation zu dokumentieren? 
 
 A: Für jede Ladestation kann (und muss) im DATEX II Modell ein "Operator" angegeben werden. Dieser benötigt eine Betreiber-ID der Bundesnetzagentur sowie eine Operator ID, außerdem den kommerziellen und geschäftlichen Namen. Weitere Kontakt-Informationen sind möglich.
  
-## 36. F: Existieren nutzbare Konverter für die Konvertierung von OCPI zu DATEX II?
+## 37. F: Existieren nutzbare Konverter für die Konvertierung von OCPI zu DATEX II?
 
 A: Im OCPI v2.2.1/v2.3.0 fehlen noch Datenfelder, die nach AFIR verpflichtend sind. An einer neuen Version wird daher gearbeitet. Ob es dann dafür Konverter geben wird, muss abgewartet werden. 
 Im Folgenden nennen wir Beispiele für Konverter der derzeitigen Versionen von OCPI und DATEX II. Diese wurden nicht von der Mobilithek geprüft und stellen daher keine Empfehlungen dar: 
