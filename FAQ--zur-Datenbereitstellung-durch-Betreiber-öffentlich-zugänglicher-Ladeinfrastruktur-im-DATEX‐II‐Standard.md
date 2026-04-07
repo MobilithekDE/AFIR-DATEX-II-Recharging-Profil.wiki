@@ -150,7 +150,7 @@ A: DATEX II is international. For this reason, the model itself is in English, a
 
 ## 34. F: Ist der Preis des Ad-hoc-Ladens Teil des definierten DATEX II Formats? 
 
-A: Ja, der Ad-Hoc Preis ist im DATEX II Modell enthalten und muss im dynamischen Teil übermittelt werden. Weitere Strompreisangaben (z. B. vertragsbasierte Tarife) sind möglich. 
+A: Ja, der Ad-Hoc Preis ist im DATEX II Modell enthalten. Er muss im statischen Teil spezifiziert werden und kann dann über den dynamischen Teil aktualisiert werden. Weitere Strompreisangaben (z. B. vertragsbasierte Tarife) sind möglich. 
 
 ## 35. F: Wie berücksichtigt das Datenmodell unterschiedliche Preismodelle neben dem „Ad-hoc“ Preis wie bspw. das „vertragsbasierte Laden“ oder das Durchleitungsmodell („bring your own contract“)?
 
