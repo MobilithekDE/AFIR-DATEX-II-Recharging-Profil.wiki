@@ -171,7 +171,7 @@ Im Folgenden nennen wir Beispiele für Konverter der derzeitigen Versionen von O
 * [CONDAX - OICP to DATEX II](https://github.com/hubject/oicp-datex-II-converter/blob/main/Documentation_CONDAX_v1.0)
 * [OCHP-DATEX2-Converter](https://github.com/e-clearing-net/OCHP-DATEX2-Converter)
 * [NDW OCPI-Receiver](https://github.com/NDW-Realtime/ndw-ocpi-receiver/tree/main/ncis-ci-o-cecs)
-* [WWCP DATEX II])https://github.com/OpenChargingCloud/WWCP_DatexII)
+* [WWCP DATEX II](https://github.com/OpenChargingCloud/WWCP_DatexII)
 
 ## 37. F: Wie müssen EVSE‑IDs korrekt angegeben werden?
 
