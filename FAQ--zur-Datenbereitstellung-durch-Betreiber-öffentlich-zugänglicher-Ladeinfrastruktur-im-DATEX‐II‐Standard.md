@@ -17,7 +17,7 @@ Die EU Kommission wird noch eine delegierte Verordnung zu den technischen Anford
  
 ## 4. F: Warum ist die Datenbereitstellung in Form des DATEX II Profils erforderlich und eine Zulieferung über OCPI nicht ausreichend?
 
-A: Es spricht nichts dagegen, OCPI-Daten anzubinden. Die Mobilithek verfügt über eine generische Schnittstelle, über die auch OCPI oder andere Formate bereitgestellt werden können. Allerdings verlangt der europäische Gesetzgeber ab April 2026 eine Bereitstellung im DATEX II Standard. Dahinter steckt der Wunsch nach einer europaweiten Harmonisierung der Daten. Wer die Datenanbindung aus Ressourcengründen nicht zweimal innerhalb eines Jahres vornehmen kann, sollte daher so bald wie möglich direkt in DATEX II bereitstellen.
+A: Es spricht nichts dagegen, OCPI-Daten anzubinden. Die Mobilithek verfügt über eine generische Schnittstelle, über die auch OCPI oder andere Formate bereitgestellt werden können. Allerdings verlangt der europäische Gesetzgeber ab April 2026 eine Bereitstellung im DATEX II Standard. Dahinter steckt der Wunsch nach einer europaweiten Harmonisierung der Daten.
  
 ## 5. F: Die AFIR-VO schreibt vor, dass Daten frei und kostenlos verfügbar sein müssen. Folgt daraus, dass alle Daten ausschließlich unter der CC0-Lizenz veröffentlicht werden müssen? 
 
@@ -32,6 +32,9 @@ A: Die Möglichkeiten der Nachnutzbarkeit sind bei der CC0 deutlich höher, als 
 ## 7. F: Was genau versteht die AFIR-Verordnung unter dynamischen Daten? Welche dynamischen Daten müssen in welcher Aktualität bereitgestellt werden?
 
 A: Bestimmte dynamische Daten (vgl. Artikel 20 Absatz 3 lit. c AFIR) sind nach dem Entwurf des delegierten Rechtsakts der Europäischen Kommission in Echtzeit zu aktualisieren, jedenfalls nicht später als eine Minute nach dem das Aktualisierungserfordernis verursachenden Ereignisses. Dies betrifft z. B. die Ad-hoc Preise für die Auflade- bzw. Betankungsdienstleistung sowie den Betriebs- und Verfügbarkeitszustand.
+
+Bei Nutzung des DATEX II Profils werden für die dynamischen Daten sog. Delta-Meldungen verwendet. Dafür gilt: Delta-Meldungen sollen nur geänderte Elemente enthalten, auf Basis der Ladepunkte. In den meisten Fällen ist dies eine Zustandsänderung (z.B. von charging auf available), es können aber auch Updates der Reservierungen oder der Preise sein. Die Übertragung der Delta-Meldungen soll nicht mit einer höheren Frequenz als 1 Hertz erfolgen – daher wird empfohlen, bei Bedarf Zustandsänderungen mehrerer Ladepunkte zusammenzufassen.
+Ein Gesamtabbild (Snapshot) muss jeweils spätestens nach 3.500 Delta-Meldungen oder nach 6 Stunden gesendet werden, je nachdem, was zuerst eintritt. Das Gesamtabbild darf aber keine neuen Daten gegenüber den Delta-Meldungen enthalten. 
 
 ## 8. F: Ist für den Ausweis einer vollständigen Stromlieferung aus erneuerbaren Energien eine „Nachvergrünung“ mit europäischen Herkunftsnachweisen (GOs) zulässig?
 
@@ -48,8 +51,7 @@ A: Die Bereitstellung über die Mobilithek ist ausreichend.
 ## 11. F: Welcher Zeitrahmen gilt für die Verpflichtung zur Datenlieferung entsprechend der in der AFIR-Verordnung gemachten Vorgaben?
 
 A: Die Datenlieferpflicht für CPOs gilt aufgrund der AFIR-Verordnung, Artikel 20, ab dem 14. April 2025. Ein bestimmtes Format ist hierbei nicht vorgegeben. CPOs können also beliebige Formate, z.B. OCPI, verwenden.
-Wir legen den verpflichteten CPOs aber dringend nahe, ihre Daten so bald wie möglich im DATEX II-Datenmodell auf der Mobilithek zur Verfügung zu stellen. Vorteilhaft daran ist für die CPO, dass ein Mehraufwand durch die letztlich erforderliche Umstellung auf DATEX II vermieden wird. Außerdem sind einheitliche Daten am besten nutzbar. Uns ist bewusst, dass es für die CPOs praktisch herausfordernd wird, ihre Daten vollständig und fristgerecht bis Mitte April dieses Jahres auf der Mobilithek zur Verfügung zu stellen, da das Inkrafttreten der Rechtsakte zu Daten quasi zeitlich mit dem Ablauf der darin vorgesehenen Umsetzungsfrist zusammenfallen dürfte. Die hiesige Erwartung an die CPOs ist daher, dass sie die Ladeinfrastrukturdaten so früh wie möglich, vollständig und im DATEX II-Format auf der Mobilithek zur Verfügung stellen.
-Spätestens ab dem 14.04.2026 müssen alle diese Kriterien erfüllt sein.
+Wir legen den verpflichteten CPOs aber dringend nahe, das auf der Mobilithek verfügbare DATEX II Profil zu verwenden. Vorteilhaft daran ist für die CPO, dass ein Mehraufwand durch die letztlich erforderliche Umstellung auf DATEX II vermieden wird. Außerdem sind einheitliche Daten am besten nutzbar.
  
 ## 12 F: Wird „Plug&Charge“ im Bereich der verpflichtenden Angaben für Ladepunkte / Stecker entsprechend der in ISO 15118 vorgenommenen Definition verstanden?
 
@@ -77,9 +79,7 @@ A: Die Informationen, die die Bundesnetzagentur (BNetzA) für das Ladesäulenreg
 
 # Fragen zur Nutzung der Mobilithek:
  
-## 17. F: Müssen Verpflichtete mit der Registrierung für die Mobilithek warten, bis die weiterführenden Informationen zum Datenprofil und zur Nutzung veröffentlicht wurden?
-
-A: Sie können sich bereits jetzt registrieren und sich mit der Plattform vertraut machen. Es sollten aber noch keine Datenangebote für DATEX II-Datenlieferungen angelegt werden. Bitte warten Sie hiermit, bis die finale Version des Datenprofils vorliegt. Wir werden hierüber rechtzeitig informieren. 
+## 17. - entfällt -
 
 ## 18. F: Gibt es eine Anleitung für Anlegen und Verwalten von Ladeinfrastruktur-bezogenen Datenangeboten auf der Mobilithek?
 
@@ -89,9 +89,9 @@ A: Ja, für das Anlegen und Verwalten von Datenangeboten liegt ein gesonderter [
 
 A: Wenn Sie Fragen bei der Anbindung an die Mobilithek oder der Implementierung der technischen Schnittstelle haben, können Sie den [Service Desk der Mobilithek](https://mobilithek.info/contact) kontaktieren. 
  
-## 20. F: Wird die Anleitung zur Nutzung der Mobilithek für die nach AFIR Datenlieferpflichtigen in einer englischsprachigen Version zur Verfügung gestellt?
+## 20. F: Ist die Anleitung zur Nutzung der Mobilithek für die nach AFIR Datenlieferpflichtigen in einer englischsprachigen Version?
 
-A: Ja, wir werden die Anleitung auch in englischer Sprache veröffentlichen.
+A: Ja, eine englischsprachige Version ist [hier](https://github.com/MobilithekDE/AFIR-DATEX-II-Recharging-Profil/tree/main/Releases/Version%2001-00-00/documentation%20english) vergügbar.
  
 ## 21.	F: Existiert eine API für die Bereitstellung der – statischen und dynamischen - Daten über die Mobilithek? Liegt eine Dokumentation der Nutzung dieser API vor? Sind Dokumentationen und technische Informationen zur Datenbereitstellung entsprechend der AFIR Verordnung verfügbar?
 
