@@ -66,7 +66,7 @@ A: Mit offenen und in einem einheitlichen Format bereitgestellten Daten soll es 
  
 ## 14. F: Verletzt die öffentliche Bereitstellung der Daten durch eine staatliche Institution das Wettbewerbsrecht?
 
-A: Die Mobilithek als staatlich betriebene technische Infrastruktur tritt nicht als Datenbereitsteller auf, sondern als Vermittler der Daten. Die Idee bei der Nutzung des Datenbrokers ist es, bei den durch EU-Regulierung betroffenen Unternehmen den Erfüllungsaufwand zu reduzieren. So müssen die betroffenen Unternehmen nicht die geforderte nach außen offene API implementieren und mit allem, was dazu gehört, betreiben. Sie brauchen sich nur mit dem Datenbroker der Mobilithek verbinden, der dann seinerseits die Schnittstelle zu allen anfragenden Systemen stellt.
+A: Die Mobilithek als staatlich betriebene technische Infrastruktur tritt nicht als Datenbereitsteller auf, sondern als Vermittler der Daten. Die Idee bei der Nutzung des Datenbrokers ist es, bei den durch EU-Regulierung betroffenen Unternehmen den Erfüllungsaufwand zu reduzieren. So müssen die betroffenen Unternehmen nicht die geforderte nach außen offene API implementieren und mit allem, was dazu gehört, betreiben. Sie brauchen sich nur mit dem Datenbroker der Mobilithek zu verbinden, der dann seinerseits die Schnittstelle zu allen anfragenden Systemen stellt.
 
 ## 15. F: Wie knüpft die Datenbereitstellung im Sinne der AFIR Verordnung an bestehende privatwirtschaftliche Praktiken des Datenaustauschs an? 
 
