@@ -50,7 +50,9 @@ A: Die Bereitstellung über die Mobilithek ist ausreichend.
  
 ## 11. F: Welcher Zeitrahmen gilt für die Verpflichtung zur Datenlieferung entsprechend der in der AFIR-Verordnung gemachten Vorgaben?
 
-A: Die Datenlieferpflicht für CPOs gilt aufgrund der AFIR-Verordnung, Artikel 20, ab dem 14. April 2025. Ein bestimmtes Format ist hierbei nicht vorgegeben. CPOs können also beliebige Formate, z.B. OCPI, verwenden.
+A: Die Datenlieferpflicht für CPOs gilt aufgrund der AFIR-Verordnung, Artikel 20, ab dem 14. April 2025. Ein bestimmtes Format ist hierbei nicht vorgegeben. Seit dem 14. April 2026 gilt aller die Verpflichtung, die Daten gemäß europäischem Standard CEN/TS 16157-10 (DATEX II - Part 10: Energy infrastructure publications) zu liefern. In Deutschland ist das bereitgestellte [DATEX II Profil für Elektro-Ladeinfrastruktur](https://github.com/MobilithekDE/AFIR-DATEX-II-Recharging-Profil/tree/main/Releases/Version%2001-00-00) verbindlich anzuwenden. 
+
+CPOs können also beliebige Formate, z.B. OCPI, verwenden.
 Wir legen den verpflichteten CPOs aber dringend nahe, das auf der Mobilithek verfügbare DATEX II Profil zu verwenden. Vorteilhaft daran ist für die CPO, dass ein Mehraufwand durch die letztlich erforderliche Umstellung auf DATEX II vermieden wird. Außerdem sind einheitliche Daten am besten nutzbar.
  
 ## 12 F: Wird „Plug&Charge“ im Bereich der verpflichtenden Angaben für Ladepunkte / Stecker entsprechend der in ISO 15118 vorgenommenen Definition verstanden?
