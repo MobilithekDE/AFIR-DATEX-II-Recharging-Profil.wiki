@@ -88,7 +88,7 @@ A: Wenn Sie Fragen bei der Anbindung an die Mobilithek oder der Implementierung 
  
 ## 19. F: Gibt es eine englischsprachige Anleitung zur Nutzung der Mobilithek für die nach AFIR Datenlieferpflichtigen?
 
-A: Ja, eine englischsprachige Version ist [hier](https://github.com/MobilithekDE/AFIR-DATEX-II-Recharging-Profil/tree/main/Releases/Version%2001-00-00/documentation%20english) verfügbar.
+A: Ja, eine englischsprachige Version ist [hier](https://mobilithek.info/cms/downloads/afir-guide) verfügbar. Die englischsprachige Dokumentation des  Datenprofils ist [hier](https://github.com/MobilithekDE/AFIR-DATEX-II-Recharging-Profil/tree/main/Releases/Version%2001-00-00/documentation%20english) verfügbar.
  
 ## 20.	F: Existiert eine API für die Bereitstellung der – statischen und dynamischen - Daten über die Mobilithek? Liegt eine Dokumentation der Nutzung dieser API vor? Sind Dokumentationen und technische Informationen zur Datenbereitstellung entsprechend der AFIR Verordnung verfügbar?
 
