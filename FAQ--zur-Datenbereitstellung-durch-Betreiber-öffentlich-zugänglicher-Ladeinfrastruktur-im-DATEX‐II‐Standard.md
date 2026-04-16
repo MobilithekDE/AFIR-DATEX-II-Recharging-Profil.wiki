@@ -59,7 +59,7 @@ Die entsprechende Definition in der EU-Regulierung lautet:
 “Possibility of conducting automatic authentication and authorisation of the recharging session on the basis of a contract-based payment concluded between the end user and the mobility service provider (yes/no) in a recharging point."
 Die DATEX II Definition wird dem entsprechend auch einen Hinweis auf die ISO 15118 erhalten.
  
-## 13. F: Wer profitiert von den bereitgestellten, einheitlichen Daten zur Ladeinfrastruktur profitieren?
+## 13. F: Wer profitiert von den bereitgestellten, einheitlichen Daten zur Ladeinfrastruktur?
 
 A: Mit offenen und in einem einheitlichen Format bereitgestellten Daten soll es Verbraucherinformationsdiensten einfach ermöglicht werden, die notwendigen Informationen über alle verfügbaren Ladestationen und deren Parameter zu erhalten, um diese Informationen in Dienste für Endkunden zu integrieren.
  
