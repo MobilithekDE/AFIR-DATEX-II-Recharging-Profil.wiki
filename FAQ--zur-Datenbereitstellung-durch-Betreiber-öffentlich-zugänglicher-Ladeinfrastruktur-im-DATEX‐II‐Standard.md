@@ -173,7 +173,20 @@ Im Folgenden nennen wir Beispiele für Konverter der derzeitigen Versionen von O
 * [NDW OCPI-Receiver](https://github.com/NDW-Realtime/ndw-ocpi-receiver/tree/main/ncis-ci-o-cecs)
 * [WWCP DATEX II](https://github.com/OpenChargingCloud/WWCP_DatexII)
 
-## 37. F: Wie müssen EVSE‑IDs korrekt angegeben werden?
+## 37. F: Welche IDs müssen verpflichtend angegeben werden?
+
+Die beiden folgenden IDs sind verpflichtend anzugeben:
+* [Operator ID des BDEW](https://bdew-codes.de/Codenumbers/EMobilityId)
+* EVSE-ID auf Ladepunkt-Ebene (siehe nächsten FAQ-Eintrag)
+
+Die Provider-ID ist anzugeben, sofern ein E-Mobility Service Provider (EMP) an der Abwicklung der Ladevorgänge beteiligt ist (andernfalls kann die Angabe entfallen):
+* [Provider-ID des BDEW](https://bdew-codes.de/Codenumbers/EMobilityId)
+
+Die beiden ID der Bundesnetzagantur können optional angegeben werden:
+* optional: Ladeeinrichtungs-ID der Bundesnetzagentur (7-stellig)
+* optional: Betreiber-ID der Bundesnetzagentur
+
+## 38. F: Wie wird die EVSE‑ID korrekt angegeben?
 
 Die EVSE-ID wird gemäß ISO 15118-2 in folgendem Format auf Ladepunkt-Ebene angegeben:
 Länderkürzel (z.B. DE) [Stern] Operator ID (3 Stellen) [Stern] Betreiber-individueller Code des Ladepunktes (alphanumerisch, evt. mit weiteren Sternen, max. 30 Stellen), ohne Leerzeichen, mit Stern als Trennung. 
@@ -181,7 +194,7 @@ Beispiel: „DE*ABC*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX“
 Da gelegentlich auch Stecker mit einer EVSE-ID identifiziert werden, muss die EVSE-ID in diesen Fällen auf den Ladepunkt-Anteil reduziert werden. 
 Die Angabe der EVSE-ID auf Stecker-Ebene ist nicht vorgesehen.
 
-## 38. F: Welche Rolle spielen IDs generell, und was sind typische Fehler?
+## 39. F: Welche Rolle spielen IDs generell, und was sind typische Fehler?
 
 A: Externe IDs wie die Operator‑ID, EVSE-ID und Provider-ID des BDEW sowie die Ladeienrichtungs-ID und Betreiber-ID der Bundesnetzagentur werden extern vorgegeben und sind dadurch bereits eindeutig und normgerecht.
 
@@ -193,7 +206,7 @@ Typische Fehler bezügl. IDs können sein:
 * Inkorekte Verwendung der Version
 Näheres dazu siehe auch in der Profil-Dokumentation.
 
-## 39. F: Welche Pflichtangaben müssen Betreiber liefern (statische & dynamische Daten)?
+## 40. F: Welche Pflichtangaben müssen Betreiber liefern (statische & dynamische Daten)?
 
 A: Gemäß AFIR müssen Betreiber statische und dynamische Daten liefern. Dazu gehören:
 * Statische Daten: Standort, Anzahl der Anschlüsse, Anschlusstyp, Ladeleistung, Betriebszeiten, Fahrzeugkompatibilität
@@ -203,23 +216,23 @@ Hinweis zu Preisen:
 AdHoc-Preisangaben sind zwingende Pflichtangabe. 
 Eine vollumfängliche, kompakte Liste aller Pflichtfelder ist derzeit nicht zentral veröffentlicht (Stand: 04/2026), die Mobilithek‑Dokumentation und das DATEX‑Modell enthalten jedoch alle Pflichtattribute
 
-## 40. F: Müssen Datenlieferanten bei dynamischen Daten immer vollständige Datenpakete senden oder "Deltas"?
+## 41. F: Müssen Datenlieferanten bei dynamischen Daten immer vollständige Datenpakete senden oder "Deltas"?
 
 A: Die Mobilithek unterstützt einen Delta‑Mechanismus, wodurch nur Änderungen gegenüber der vorherigen Lieferung übertragen werden müssen.
 Wichtig: Deltas müssen „echt“ sein, die erneute Übermittlung unveränderter Daten ist also zu vermeiden. Zusätzlich sollten Betreiber regelmäßig vollständige Snapshots liefern, mit denen die Deltas dann synchronisiert werden können. Näheres dazu siehe Frage Nr. 7 und 41 sowie in der Profil-Dokumentation.
 
-## 41. F: Was ist “best practice” im Bereich der Delta-Datenlieferungen und der Zustandswechsel von Ladepunkten?
+## 42. F: Was ist “best practice” im Bereich der Delta-Datenlieferungen und der Zustandswechsel von Ladepunkten?
 
 A: Bitte liefern Sie nach maximal 3.500 Deltas immer einen Snapshot, sonst dauert für die Nutzer Ihrer Daten das Synchronisieren zu lange. Außerdem sollte nicht mehr als ein Delta-Datenpaket pro Sekunde geliefert werden, da sonst die Anliefergeschwindigkeit die Abholgeschwindigkeit übersteigen kann, was zu Inkonsistenzen bei den Nutzern Ihrer Daten führen kann. Daher ist es sehr sinnvoll, wenn Sie bei sehr häufigen Änderungen in Ihrem Datenbestand die Daten bis zu einer Anlieferungsrate von 1 Hz puffern, auch wenn dies seitens Mobilithek technisch nicht zwingend erforderlich ist. Aber Ihre Daten können sonst nicht sauber weiter verarbeitet werden.
 
 Saubere Zustandswechsel von Ladepunkten: Im regulären, fehlerfreien Betrieb des Ladepunktes sollten sich nur die Werte available, charging und evt. reserved abwechseln (es gibt aber weitere Werte für Sonder-Situationen). Die Meldungen der Zustandswechsel sollen sauber und Endnutzer-freundlich erfolgen – beispielsweise ist zu vermeiden, dass zwischen charging und available noch ein kurzes inoperative gesendet wird (und vergleichbare Fälle). Ebenso soll ein ‚Flimmern‘ verschiedener Zustände vermieden werden.
 
-## 42. F: Wie häufig müssen statische Daten aktualisiert werden?
+## 43. F: Wie häufig müssen statische Daten aktualisiert werden?
 
 Die EU-Gesetzgebung fordert ein Update „nicht später als 24 Stunden nach einer Änderung“.
 Es ist keine Vorgabe zur regelmäßigen Übertragung vorgesehen, sofern es keine Änderungen gibt. 
 
-## 43. 	Was sind die häufigsten Gründe für schlechte Datenqualität?
+## 44. 	Was sind die häufigsten Gründe für schlechte Datenqualität?
 
 A: Basierend auf Auswertungen der Mobilithek sind dies:
 * Falsches oder veraltetes DATEX‑II-Schema
