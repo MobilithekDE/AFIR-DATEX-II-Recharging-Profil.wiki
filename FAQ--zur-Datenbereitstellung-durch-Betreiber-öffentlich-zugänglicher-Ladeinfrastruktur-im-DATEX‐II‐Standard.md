@@ -214,7 +214,7 @@ A: Gemäß AFIR müssen Betreiber statische und dynamische Daten liefern. Dazu g
 Dies ist u. a. in AFIR Art. 20 und in der Dokumentation des DATEX II Datenprofils beschrieben.
 Hinweis zu Preisen:
 AdHoc-Preisangaben sind zwingende Pflichtangabe. 
-Eine vollumfängliche, kompakte Liste aller Pflichtfelder ist derzeit nicht zentral veröffentlicht (Stand: 04/2026), die Mobilithek‑Dokumentation und das DATEX‑Modell enthalten jedoch alle Pflichtattribute
+Eine vollumfängliche, kompakte Liste aller Pflichtfelder ist derzeit nicht zentral veröffentlicht (Stand: 04/2026), die Mobilithek‑Dokumentation und das DATEX‑Modell enthalten jedoch alle Pflichtattribute.
 
 ## 41. F: Müssen Datenlieferanten bei dynamischen Daten immer vollständige Datenpakete senden oder "Deltas"?
 
@@ -223,9 +223,9 @@ Wichtig: Deltas müssen „echt“ sein, die erneute Übermittlung unveränderte
 
 ## 42. F: Was ist “best practice” im Bereich der Delta-Datenlieferungen und der Zustandswechsel von Ladepunkten?
 
-A: Bitte liefern Sie nach maximal 3.500 Deltas immer einen Snapshot, sonst dauert für die Nutzer Ihrer Daten das Synchronisieren zu lange. Außerdem sollte nicht mehr als ein Delta-Datenpaket pro Sekunde geliefert werden, da sonst die Anliefergeschwindigkeit die Abholgeschwindigkeit übersteigen kann, was zu Inkonsistenzen bei den Nutzern Ihrer Daten führen kann. Daher ist es sehr sinnvoll, wenn Sie bei sehr häufigen Änderungen in Ihrem Datenbestand die Daten bis zu einer Anlieferungsrate von 1 Hz puffern, auch wenn dies seitens Mobilithek technisch nicht zwingend erforderlich ist. Aber Ihre Daten können sonst nicht sauber weiter verarbeitet werden.
+A: Bitte liefern Sie nach **maximal** 3.500 Deltas immer einen Snapshot, sonst dauert für die Nutzer Ihrer Daten das Synchronisieren zu lange. Außerdem sollte nicht mehr als ein Delta-Datenpaket pro Sekunde geliefert werden, da sonst die Anliefergeschwindigkeit die Abholgeschwindigkeit übersteigen kann, was zu Inkonsistenzen bei den Nutzern Ihrer Daten führen kann. Daher ist es sehr sinnvoll, wenn Sie bei sehr häufigen Änderungen in Ihrem Datenbestand die Daten bis zu einer Anlieferungsrate von 1 Hz puffern, auch wenn dies seitens Mobilithek technisch nicht zwingend erforderlich ist. Aber Ihre Daten können sonst nicht sauber weiter verarbeitet werden.
 
-Saubere Zustandswechsel von Ladepunkten: Im regulären, fehlerfreien Betrieb des Ladepunktes sollten sich nur die Werte available, charging und evt. reserved abwechseln (es gibt aber weitere Werte für Sonder-Situationen). Die Meldungen der Zustandswechsel sollen sauber und Endnutzer-freundlich erfolgen – beispielsweise ist zu vermeiden, dass zwischen charging und available noch ein kurzes inoperative gesendet wird (und vergleichbare Fälle). Ebenso soll ein ‚Flimmern‘ verschiedener Zustände vermieden werden.
+Saubere Zustandswechsel von Ladepunkten: Im regulären, fehlerfreien Betrieb des Ladepunktes sollten sich nur die Werte _available_, _charging_ und evt. _reserved_ abwechseln (es gibt aber weitere Werte für Sonder-Situationen). Die Meldungen der Zustandswechsel sollen sauber und Endnutzer-freundlich erfolgen – beispielsweise ist zu vermeiden, dass zwischen _charging_ und _available_ noch ein kurzes _inoperative_ gesendet wird (und vergleichbare Fälle). Ebenso soll ein ‚Flimmern‘ verschiedener Zustände vermieden werden.
 
 ## 43. F: Wie häufig müssen statische Daten aktualisiert werden?
 
@@ -235,11 +235,11 @@ Es ist keine Vorgabe zur regelmäßigen Übertragung vorgesehen, sofern es keine
 ## 44. 	Was sind die häufigsten Gründe für schlechte Datenqualität?
 
 A: Basierend auf Auswertungen der Mobilithek sind dies:
-* Falsches oder veraltetes DATEX‑II-Schema
+* Falsches oder veraltetes DATEX II-Schema
 * Unvollständige Pflichtangaben (z. B. keine Preise, fehlende EVSE‑IDs)
 * Falsche oder nicht eindeutige IDs
 * Übermittlung vollständiger Datensätze ohne Deltas → hohe Last, vermehrte Fehler
-* Keine Aggregations von Delta-Meldungen (z.B. Zustandswechsel von nur genau einem Ladepunkt pro Meldung), was bei Anbietern mit vielen Ladestationen zu extremen Datenraten führen kann
+* Keine Aggregation von Delta-Meldungen (z. B. Zustandswechsel von nur genau einem Ladepunkt pro Meldung), was bei Anbietern mit vielen Ladestationen zu extremen Datenraten führen kann
 * Unregelmäßige Updates der statischen Daten
 * Inkompatible oder proprietäre Datenstrukturen statt DATEX II
 
