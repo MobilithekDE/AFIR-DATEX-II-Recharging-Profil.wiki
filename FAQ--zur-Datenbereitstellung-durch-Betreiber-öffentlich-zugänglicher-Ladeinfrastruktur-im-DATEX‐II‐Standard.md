@@ -182,7 +182,7 @@ Die beiden folgenden IDs sind verpflichtend anzugeben:
 Die Provider-ID ist anzugeben, sofern ein E-Mobility Service Provider (EMP) an der Abwicklung der Ladevorgänge beteiligt ist (andernfalls kann die Angabe entfallen):
 * [Provider-ID des BDEW](https://bdew-codes.de/Codenumbers/EMobilityId)
 
-Die beiden IDs der Bundesnetzagantur können optional angegeben werden:
+Die beiden IDs der Bundesnetzagentur können optional angegeben werden:
 * optional: Ladeeinrichtungs-ID der Bundesnetzagentur (7-stellig)
 * optional: Betreiber-ID der Bundesnetzagentur
 
