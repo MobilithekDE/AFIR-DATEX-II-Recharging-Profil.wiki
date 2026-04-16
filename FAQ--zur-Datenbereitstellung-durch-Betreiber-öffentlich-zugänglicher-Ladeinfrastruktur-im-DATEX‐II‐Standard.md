@@ -189,7 +189,7 @@ Die beiden IDs der Bundesnetzagentur können optional angegeben werden:
 
 Die EVSE-ID wird gemäß ISO 15118-2 in folgendem Format auf Ladepunkt-Ebene angegeben:
 Länderkürzel (z.B. DE) [Stern] Operator ID (3 Stellen) [Stern] Betreiber-individueller Code des Ladepunktes (alphanumerisch, evt. mit weiteren Sternen, max. 30 Stellen), ohne Leerzeichen, mit Stern als Trennung. 
-Beispiel: „DE*ABC*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX“
+Beispiel: „DE\*ABC\*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX“
 
 Da gelegentlich auch Stecker mit einer EVSE-ID identifiziert werden, muss die EVSE-ID in diesen Fällen auf den Ladepunkt-Anteil reduziert werden. 
 Die Angabe der EVSE-ID auf Stecker-Ebene ist nicht vorgesehen.
