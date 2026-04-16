@@ -203,6 +203,7 @@ Typische Fehler bezügl. IDs können sein:
 * Verwendung von Kategorien oder Attributen anstelle einer ID (z. B. „AC11“ als ID → unzulässig)
 * IDs, die pro Snapshot wechseln
 * Inkorekte Verwendung der Version
+
 Näheres dazu siehe auch in der Profil-Dokumentation.
 
 ## 40. F: Welche Pflichtangaben müssen Betreiber liefern (statische & dynamische Daten)?
