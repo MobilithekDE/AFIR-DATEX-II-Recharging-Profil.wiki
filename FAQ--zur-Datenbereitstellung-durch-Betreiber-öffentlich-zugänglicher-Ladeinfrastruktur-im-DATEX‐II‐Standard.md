@@ -95,15 +95,11 @@ Ihre Ansprechpartnerinnen:
 
 Für Nordrhein-Westfalen: MOBIDROM
 
-Frau Andrea Freitag, Partnermanagerin Ladesäulen
-
-Email: [Andrea.Freitag@mobidrom.nrw](mailto:Andrea.Freitag@mobidrom.nrw)
+Frau Andrea Freitag, Partnermanagerin Ladesäulen, Email: [Andrea.Freitag@mobidrom.nrw](mailto:Andrea.Freitag@mobidrom.nrw)
 
 Für Baden-Württemberg: MobiData BW®
 
-Frau Antje Falkinger, Partnermanagerin Team Mobilitätsdaten & Innovationen
-
-Email: [Antje.Falkinger@nvbw.de](mailto:Antje.Falkinger@nvbw.de)
+Frau Antje Falkinger, Partnermanagerin Team Mobilitätsdaten & Innovationen, Email: [Antje.Falkinger@nvbw.de](mailto:Antje.Falkinger@nvbw.de)
 
 
 # Fragen zur Nutzung der Mobilithek:
@@ -274,3 +270,6 @@ A: Basierend auf Auswertungen der Mobilithek sind dies:
 * Unregelmäßige Updates der statischen Daten
 * Inkompatible oder proprietäre Datenstrukturen statt DATEX II
 
+## 46. 	Ist es gemäß AFIR notwendig, dass man als Betreiber auch die unterstützten E-Mobility-Provider (EMP) im eigenen Datenangebot referenziert über eine ProviderID? 
+
+A: Ja, die Verfügbarmachung von Daten über die verfügbaren EMPs auf Ladestationsebene ist gem. [Art. 1 Delegierte VO (EU) 2025/671](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202500671#art_1) verpflichtend. Dort wird Art. 20 Abs. 2 UAbs. b) AFIR um „Mobilitätsdienstleister, die vertragsbasierte Ladedienste anbieten“ erweitert. Gem. [Tabelle B, Punkt 7, Anhang Durchführungsverordnung (EU) 2025/655](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202500655#anx_1) ist dieses Datenfeld wie folgt beschrieben: „Namen der Mobilitätsdienstleister, die vertragsbasierte Zahlungsoptionen anbieten und an einer Ladestation akzeptiert werden.“
