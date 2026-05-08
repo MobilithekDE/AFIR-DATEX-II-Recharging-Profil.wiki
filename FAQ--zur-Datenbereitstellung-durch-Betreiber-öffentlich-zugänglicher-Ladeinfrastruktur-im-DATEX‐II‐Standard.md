@@ -90,14 +90,21 @@ Das bietet weitere Vorteile für Ladesäulenbetreiber:
 * Langfristige Unterstützung nachhaltiger Mobilität
 
 Das Unterstützungs- und Beratungsangebot von MOBIDROM und MobiData BW® steht allen Betreibern öffentlich zugänglicher Ladesäulen in Nordrhein-Westfalen, bzw. Baden-Württemberg kostenfrei zur Verfügung. Nutzen Sie gerne das Angebot und gehen aktiv auf MOBIDROM, bzw. MobiDataBW® zu, um Ihre Ladeinfrastrukturdaten entsprechend den Anforderungen bereitzustellen.
+
 Ihre Ansprechpartnerinnen:
+
 Für Nordrhein-Westfalen: MOBIDROM
+
 Frau Andrea Freitag, Partnermanagerin Ladesäulen
+
 Email: [Andrea.Freitag@mobidrom.nrw](mailto:Andrea.Freitag@mobidrom.nrw)
 
 Für Baden-Württemberg: MobiData BW®
+
 Frau Antje Falkinger, Partnermanagerin Team Mobilitätsdaten & Innovationen
+
 Email: [Antje.Falkinger@nvbw.de](mailto:Antje.Falkinger@nvbw.de)
+
 
 # Fragen zur Nutzung der Mobilithek:
 
