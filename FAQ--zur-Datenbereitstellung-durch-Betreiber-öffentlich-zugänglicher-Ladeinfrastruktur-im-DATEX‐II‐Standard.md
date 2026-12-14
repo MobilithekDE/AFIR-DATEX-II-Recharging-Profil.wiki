@@ -99,7 +99,7 @@ Frau Andrea Freitag, Partnermanagerin Ladesäulen, Email: [Andrea.Freitag@mobidr
 
 Für Baden-Württemberg: MobiData BW®
 
-Frau Antje Falkinger, Partnermanagerin Team Mobilitätsdaten & Innovationen, Email: [Antje.Falkinger@nvbw.de](mailto:Antje.Falkinger@nvbw.de)
+Email: [mobidata-bw@nvbw.de](mailto:mobidata-bw@nvbw.de)
 
 
 # Fragen zur Nutzung der Mobilithek:
